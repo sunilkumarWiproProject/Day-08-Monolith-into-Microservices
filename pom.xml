@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.codewithme.www</groupId>
-	<artifactId>CourseService</artifactId>
+	<artifactId>MarksService</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>CourseService</name>
+	<name>MarksService</name>
 	<description>Demo project for SpringBoot</description>
 	<url/>
 	<licenses>
